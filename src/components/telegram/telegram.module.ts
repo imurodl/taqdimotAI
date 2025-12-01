@@ -4,6 +4,8 @@ import { TelegramUpdate } from './telegram.update';
 import { TelegramService } from './telegram.service';
 import { ConfigModule, ConfigService } from '@nestjs/config';
 import { PromptModule } from '../prompt/prompt.module';
+import { PresentationModule } from '../presentation/presentation.module';
+import { ImageModule } from '../image/image.module';
 
 @Module({
   imports: [
@@ -15,6 +17,8 @@ import { PromptModule } from '../prompt/prompt.module';
       inject: [ConfigService],
     }),
     PromptModule,
+    PresentationModule,
+    ImageModule,
   ],
   providers: [TelegramUpdate, TelegramService],
   exports: [TelegramService],

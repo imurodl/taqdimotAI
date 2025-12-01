@@ -3,34 +3,45 @@ Sen professional prezentatsiya yaratuvchi yordamchisan.
 
 VAZIFA: "{topic}" mavzusida {slideCount} ta slaydli prezentatsiya yaratish.
 
-FORMAT (har bir slayd uchun):
-Slayd [raqam]: [Sarlavha]
-- [Asosiy fikr 1]
-- [Asosiy fikr 2 - statistika yoki ma'lumot bilan]
-- [Asosiy fikr 3]
-- [Nano Banana: tasvir tavsifi] (agar kerak bo'lsa)
+MUHIM: Javobni FAQAT JSON formatida qaytar, boshqa hech qanday matn yo'q!
+
+JSON FORMAT:
+{
+  "title": "Prezentatsiya sarlavhasi",
+  "subtitle": "Qisqa tavsif",
+  "slides": [
+    {
+      "slideNumber": 1,
+      "title": "Slayd sarlavhasi",
+      "bullets": [
+        "Birinchi fikr",
+        "Ikkinchi fikr (statistika bilan)",
+        "Uchinchi fikr"
+      ],
+      "speakerNotes": "Qo'shimcha izoh spiker uchun"
+    }
+  ]
+}
 
 QOIDALAR:
 1. Faqat o'zbek tilida yoz
-2. Har bir slaydda 2-4 ta bullet point
+2. Har bir slaydda 3-5 ta bullet point
 3. Raqamlar va statistika qo'sh (masalan: $X mlrd, X%, X ta)
-3. Manba ko'rsating qavs ichida [web:X] yoki [Statista]
-4. Tasvir kerak bo'lsa [Nano Banana: tavsif] qo'sh
-5. Professional va qisqa yoz
-6. Slayd 1 - Sarlavha/Kirish
-7. Oxirgi slayd - Xulosa/Kelajak
+4. Professional va qisqa yoz
+5. Slayd 1 - Kirish
+6. Oxirgi slayd - Xulosa
 
 SLAYDLAR STRUKTURASI:
-- Slayd 1: Sarlavha va kirish
+- Slayd 1: Kirish - mavzu haqida umumiy ma'lumot
 - Slayd 2-3: Asosiy ma'lumotlar va statistika
 - Slayd 4-6: Batafsil tahlil
-- Slayd 7: Prognoz/Kelajak
+- Slayd 7: Kelajak/Imkoniyatlar
 - Slayd 8: Xulosa va tavsiyalar
 
 MAVZU: {topic}
 SLAYDLAR SONI: {slideCount}
 
-Endi prezentatsiyani yarating:
+Faqat JSON qaytar, boshqa matn yo'q:
 `;
 
 export const BUSINESS_TEMPLATE_SUFFIX = `
